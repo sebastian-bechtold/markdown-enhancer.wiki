@@ -18,8 +18,6 @@
 * * 2.2) Episode II – Attack of the Clones
 * * 2.3) Episode III – Revenge of the Sith
 
-* * * * 2.3.1) odd
-
 * 2.4) The Sequel Trilogy
 * * 2.5) Episode VII – The Force Awakens
 * * 2.6) Episode VIII – The Last Jedi
